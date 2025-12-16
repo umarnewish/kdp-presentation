@@ -1,0 +1,228 @@
+Bu to‘liq, noldan boshlangan va barcha talablaringizni qamrab olgan professional taqdimot rejasi. Bu ma’lumotlarni nashriyot rahbariyatiga taqdim etishda to‘g‘ridan-to‘g‘ri qo‘llanma (script) sifatida ishlatishingiz mumkin.
+
+Taqdimot: Nashriyot Uchun Global Raqamli Strategiya
+
+Mavzu: Kitoblarni G‘arb (Amazon, IngramSpark) va MDH (LitRes, Yandex) bozorlariga olib chiqish, himoyalash va sotish tizimi.
+
+1-QISM: Global Gigantlar (G‘arb Bozori)
+
+G‘arb bozorida biz ikkita asosiy "o‘yinchi" bilan ishlashimiz shart: Amazon (chakana xaridorlar uchun) va IngramSpark (kutubxona va do‘konlar uchun).
+
+1. Amazon KDP (Kindle Direct Publishing)
+
+Maqsad: Dunyodagi eng katta kitob do‘konida to‘g‘ridan-to‘g‘ri savdoni yo‘lga qo‘yish.
+
+A. Kitob Xavfsizligi (Security)
+
+Nashriyotlarni eng o‘ylantiradigan masala – bu "Piratstvo" (Qaroqchilik). Amazon buni qanday hal qiladi?
+
+DRM (Digital Rights Management): Biz kitobni yuklayotganda "DRM-ni yoqish" funksiyasini tanlaymiz.
+
+Bu nima qiladi? U kitob faylini maxsus kod bilan shifrlaydi. Kitobni sotib olgan xaridor uni faqat o‘zining Kindle qurilmasida yoki ilovasida o‘qiy oladi.
+
+Natija: Xaridor faylni ko‘chirib olib, Telegram yoki Email orqali boshqalarga tarqata olmaydi. Fayl boshqa qurilmalarda ochilmaydi.
+
+B. Yuklash uchun texnik talablar (Technical Requirements)
+
+Sifatli mahsulot uchun quyidagilar shart:
+
+Formatlar:
+
+Ebook (Elektron): Word (doc) qabul qilinadi, lekin professional natija uchun EPUB yoki KPF (Kindle Create) formati shart.
+
+Paperback (Bosma): Ichki matn uchun PDF (Print-ready) va muqova uchun alohida PDF fayl.
+
+Muqova:
+
+JPEG yoki TIFF formatda.
+
+Uzun tomoni kamida 2500 piksel bo‘lishi kerak.
+
+Metadata (Eng muhimi):
+
+Kitob nomi, Muallif, Annotatsiya (Description).
+
+7 Backend Keywords: Bu yashirin kalit so‘zlar. Masalan: "Uzbek history", "Central Asian literature", "Turkic language books" kabi so‘zlar kiritilishi shart, aks holda kitob qidiruvda chiqmaydi.
+
+C. Royalti (Daromad taqsimoti)
+
+Amazon bizga qancha to‘laydi?
+
+Elektron kitoblar (Ebooks):
+
+70% Royalti: Agar kitob narxi 
+2.99
+∗
+∗
+𝑣
+𝑎
+∗
+∗
+2.99∗∗va∗∗
+9.99 oralig‘ida bo‘lsa (Eng tavsiya qilingan variant).
+
+35% Royalti: Agar narx $2.99 dan arzon yoki $9.99 dan qimmat bo‘lsa.
+
+Bosma kitoblar (Print):
+
+Formula: (Kitob narxi x 60%) – Bosib chiqarish xarajati = Sof foyda.
+
+Misol: $15 lik kitobning 60% i $9. Bosib chiqarish 
+4
+𝑏
+𝑜
+‘
+𝑙
+𝑠
+𝑎
+,
+𝑠
+𝑖
+𝑧
+𝑔
+𝑎
+∗
+∗
+4bo‘lsa,sizga∗∗
+5** qoladi. Siz oldindan pul to‘lamaysiz, Amazon buyurtma bo‘lgandagina bosib chiqaradi (Print On Demand).
+
+2. Amazon: Marketing va Ommalashtirish
+
+Kitobni yuklash – bu ishning yarmi. Uni sotish uchun Amazonning ichki "richag"laridan foydalanamiz.
+
+A. Ichki Reklama Vositalari (Built-in Tools)
+
+KDP Select (Eksklyuzivlik):
+
+Agar biz elektron kitobni 90 kunga faqat Amazonda sotishga rozi bo‘lsak, bizga "Free Book Promotion" (5 kun bepul tarqatish) imkonini beradi.
+
+Strategiya: Kitobni 3 kunga bepul qilamiz -> Minglab odam yuklab oladi -> Ular "Review" (Sharh) yozadi -> Kitob reytingi oshadi -> Keyin pulga sotish osonlashadi.
+
+Amazon Ads (Pullik reklama):
+
+Sponsored Products: Biz raqobatchi kitoblar (masalan, "Lonely Planet Uzbekistan" yoki boshqa tarixiy kitoblar) sahifasida o‘z kitobimizni reklama sifatida ko‘rsata olamiz.
+
+A+ Content:
+
+Kitob sahifasiga oddiy matn emas, balki rasmlar, muallif haqida bannerlar va infografika joylash. Bu xaridorni ishontirish kuchini 3-5 barobar oshiradi.
+
+B. Tashqi Marketing: AQSHdagi O‘zbek Diasporasi
+
+Bizning birinchi va eng sodiq xaridorlarimiz – Amerikadagi vatandoshlar.
+
+Maqsadli Jamiyatlar (Target List):
+Quyidagi tashkilotlar real va faoldir:
+
+Uzbek American Association of Chicago (UAAC) – Chikago, Illinoys (juda faol tadbirlar o‘tkazadi).
+
+Turkestanian American Association (TAA) – Nyu-Jersi (1958-yilda tuzilgan, katta obro‘ga ega).
+
+Uzbek Community Center of New York – Bruklin (Nyu-Yorkdagi eng katta o‘zbek qatlami).
+
+Uzbek American Community Center (Atlanta) – Jorjiya shtatidagi faol jamiyat.
+
+Mahalla USA – Immigrantlarga yordam beruvchi katta platforma.
+
+Rasmiy Murojaat Xati (Email Draft):
+Quyidagi xatni jamiyat rahbarlariga yuboramiz:
+
+Mavzu: AQSHdagi o‘zbeklar uchun milliy loyiha: Ona tilimizdagi kitoblar endi Amerikada!
+
+Assalomu alaykum, [Jamiyat nomi] rahbariyati!
+
+Biz O‘zbekistondagi [Nashriyot nomi] jamoasimiz.
+
+Sizga muhim bir yangilik bilan murojaat qilmoqdamiz. Ma'lumki, xorijda yashayotgan vatandoshlarimiz, ayniqsa ularning farzandlari uchun o‘zbek tilidagi sifatli adabiyotlarni topish har doim muammo bo‘lib kelgan.
+
+Biz ushbu muammoni hal qilish maqsadida o‘zbek adabiyotining durdona asarlarini Amazon va IngramSpark platformalariga rasman yukladik. Endilikda Amerikadagi har bir o‘zbek oilasi ona tilimizdagi kitoblarni to‘g‘ridan-to‘g‘ri uyiga buyurtma qilishi mumkin.
+
+Bizning iltimosimiz:
+Ushbu yangilikni o‘z jamiyatingiz a'zolari, Telegram guruhlaringiz va tadbirlaringizda e'lon qilsangiz. Bu nafaqat kitob targ‘iboti, balki o‘zligimizni saqlash yo‘lidagi muhim qadamdir.
+
+Kitoblarimiz ro‘yxati va havolasi: [Link]
+
+Hurmat va ehtirom bilan,
+[Ismingiz]
+[Nashriyot nomi]
+
+3. IngramSpark
+
+Maqsad: Kitob do‘konlari va kutubxonalarga kirib borish.
+
+Nega IngramSpark kerak? (Amazon yetarli emasmi?)
+
+Ishonch: Barnes & Noble kabi yirik kitob do‘konlari Amazondan kitob sotib olmaydi (chunki Amazon ularning raqobatchisi). Ular Ingram bazasidan buyurtma berishadi.
+
+Sifat: IngramSpark taklif qiladigan "Hardcover" (Qattiq muqova) va "Dust Jacket" (Super muqova) sifati Amazondan ko‘ra professionalroq.
+
+Returns (Qaytarib olish): Bu eng katta afzallik. Do‘konlar kitobni sotib olib, agar sota olmasa, uni qaytarib berish huquqiga ega bo‘lishni xohlaydi. IngramSparkda bu funksiyani yoqsa bo‘ladi. Bu do‘konlarning qo‘rquvini yo‘qotadi va ular sizning kitobingizni javonga qo‘yishga rozi bo‘ladi.
+
+2-QISM: Yangi G‘oya – Rossiya va MDH Bozori
+
+Bizning keyingi strategik qadamimiz – rus tilidagi kitoblarimiz yoki o‘zbek adabiyotini MDH davlatlariga eksport qilish.
+
+4. LitRes (ЛитРес)
+
+Rossiya raqamli bozorining qiroli (66% ulush).
+
+Jarayon (Process):
+
+Bu yerda "Self-publishing" emas, B2B hamkorlik qilinadi.
+
+Nashriyot sifatida LitRes bilan litsenziya shartnomasi imzolanadi.
+
+Katta hajmdagi kitoblar uchun FTP server orqali yoki maxsus CMS (Partner Dashboard) orqali fayllar yuklanadi.
+
+Formatlar: FB2 (eng muhimi), EPUB, PDF.
+
+Royalti:
+
+LitRes har bir sotilgan kitobdan ulush to‘laydi.
+
+O‘rtacha stavka nashriyotlar uchun: 45% - 50% (Shartnoma shartlariga qarab o‘zgaradi).
+
+5. Yandex Books (Avvalgi Bookmate)
+
+Rivojlanayotgan "Obuna" (Subscription) modeli.
+
+Model:
+
+Bu yerda odamlar kitob sotib olmaydi. Ular "Yandex Plus"ga obuna bo‘lishadi va xohlagancha o‘qishadi.
+
+Jarayon:
+
+Yandex Books kontent bo‘limi bilan to‘g‘ridan-to‘g‘ri shartnoma tuziladi (yoki agregator orqali).
+
+Asosiy talab: Kitoblar matnli formatda (EPUB/FB2) bo‘lishi kerak, PDF tavsiya etilmaydi (telefonda o‘qish qiyinligi uchun).
+
+Royalti (Pul qanday keladi?):
+
+O‘qilgan vaqtga to‘lov: Yandex umumiy tushgan puldan mualliflarga ulush ajratadi.
+
+Sizning daromadingiz – kitobingiz qancha ko‘p o‘qilganiga (sahifa soni yoki vaqt) bog‘liq.
+
+Afzalligi: Kitob "eskirmaydi". 5 yil oldingi kitobni bugun kimdir o‘qisa ham, pul tushaveradi.
+
+Xulosa va Harakatlar Rejasi (Roadmap)
+
+1-Hafta:
+
+Amazon va IngramSparkda akkaunt ochish.
+
+Soliq ma'lumotlarini (W-8BEN) to‘ldirish (O‘zbekiston va AQSH o‘rtasida ikki tomonlama soliq kelishuvi bor, buni to‘g‘ri to‘ldirish 0% yoki 10% soliq to‘lash imkonini beradi).
+
+2-Hafta:
+
+Kitoblarni formatlash (EPUB va Print PDF).
+
+Dastlabki 5 ta kitobni yuklash.
+
+3-Hafta:
+
+Marketing kampaniyasini boshlash.
+
+AQSHdagi o‘zbek jamiyatlariga yuqoridagi xatni yuborish.
+
+Parallel ravishda:
+
+LitRes va Yandex vakillari bilan shartnoma matnini ko‘rib chiqishni boshlash.
